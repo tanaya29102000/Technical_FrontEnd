@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Boxes</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Top Box -->
+    <div class="box" tabindex="0" aria-expanded="false">
+      <h2>Top Box</h2>
+      <div class="options">
+        <div class="colors">
+          <span data-color="lightcoral" class="swatch" style="background: lightcoral;"></span>
+          <span data-color="lightblue" class="swatch" style="background: lightblue;"></span>
+          <span data-color="lightgreen" class="swatch" style="background: lightgreen;"></span>
+        </div>
+        <div class="sizes">
+          <button data-size="small">S</button>
+          <button data-size="medium">M</button>
+          <button data-size="large">L</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Middle Box -->
+    <div class="box" tabindex="0" aria-expanded="false">
+      <h2>Middle Box</h2>
+      <div class="options">
+        <div class="colors">
+          <span data-color="lightpink" class="swatch" style="background: lightpink;"></span>
+          <span data-color="khaki" class="swatch" style="background: khaki;"></span>
+          <span data-color="lavender" class="swatch" style="background: lavender;"></span>
+        </div>
+        <div class="sizes">
+          <button data-size="small">S</button>
+          <button data-size="medium">M</button>
+          <button data-size="large">L</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Box -->
+    <div class="box" tabindex="0" aria-expanded="false">
+      <h2>Bottom Box</h2>
+      <div class="options">
+        <div class="colors">
+          <span data-color="peachpuff" class="swatch" style="background: peachpuff;"></span>
+          <span data-color="lightseagreen" class="swatch" style="background: lightseagreen;"></span>
+          <span data-color="plum" class="swatch" style="background: plum;"></span>
+        </div>
+        <div class="sizes">
+          <button data-size="small">S</button>
+          <button data-size="medium">M</button>
+          <button data-size="large">L</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.jsx"></script>
+</body>
+</html>
